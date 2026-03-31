@@ -1,0 +1,124 @@
+body, td, th{
+    font-family: Tahoma, Geneva, sans-serif;
+    font-size: 14px;
+    color: aliceblue;
+}
+
+body{
+    background:  rgb(0, 0, 0);
+    margin-top: 0px;
+    width: 950px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 0px;
+}
+
+/* ESTILIZAÇÃO DO MENU */
+#link{
+    text-align: right;
+    padding-top: 90px;
+    padding-right: 15px;
+    padding-left: 15px;
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+    overflow: hidden;
+    background: palevioletred;
+    float: left;
+    width: 100%;
+    height: 50%;
+    font-size: 25px;
+}
+#link p{
+    font-size: 20px;
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+#link p a{
+    font-weight: normal;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+    margin-left: 10px;
+    padding-top: 3px;
+    padding-right: 25px;
+    padding-left: 25px;
+    border-top: hotpink;
+}
+
+#link a:hover{
+    background-color: rgb(147, 248, 147);
+}
+
+a:link{
+    color: darkgreen;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:visited{
+    text-decoration: none;
+    color: hotpink;
+}
+
+a:hover{
+    text-decoration: underline;
+    color: darkgreen;
+    font-weight: bold;
+}
+
+a:active{
+    text-decoration: none;
+}
+
+h1{
+    font-size: 50px;
+    text-align: center;
+    color: rgb(184, 243, 189);
+    font-weight: normal;
+    margin-bottom: 0px;
+    padding: 50px;
+}
+
+h2{
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    padding: 50px;
+    margin-top: 0px;
+    text-decoration: underline;
+    font-style: italic;
+}
+
+h3{
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    font-weight: normal;
+}
+
+p{
+    font-size: 25px;
+}
+
+#titulo{
+    margin-top: 0%;
+}
+
+
+img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+ul li{
+    font-size: 25px;
+    padding: 15px;
+}
+
+ol li{
+    font-size: 25px;
+    padding: 15px;
+}
+#topo{
+    text-align: right;
+}
